@@ -1,0 +1,8 @@
+STB/Remote/utils/LocatingStrategies.class
+STB/Remote/ExtentReports/ExtentReportListener.class
+STB/Remote/retry/RetryAnalyzer.class
+STB/Remote/ExtentReports/AddLogsInReport.class
+STB/Remote/utils/AppiumUtils.class
+STB/Remote/ExtentReports/ConfigureExtentReport.class
+STB/Remote/utils/iOSFeatures.class
+STB/Remote/utils/CompareImages.class

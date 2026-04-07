@@ -1,0 +1,1394 @@
+<!DOCTYPE html>
+
+<html>
+  <head>
+  <meta charset='utf-8'>
+  <title>TestNG reports</title>
+
+    <link type="text/css" href="testng-reports1.css" rel="stylesheet" id="ultra" />
+    <link type="text/css" href="testng-reports.css" rel="stylesheet" id="retro" disabled="false"/>
+    <script type="text/javascript" src="jquery-3.6.0.min.js"></script>
+    <script type="text/javascript" src="testng-reports.js"></script>
+    <script type="text/javascript" src="https://www.google.com/jsapi"></script>
+    <script type='text/javascript'>
+      google.load('visualization', '1', {packages:['table']});
+      google.setOnLoadCallback(drawTable);
+      var suiteTableInitFunctions = new Array();
+      var suiteTableData = new Array();
+    </script>
+    <!--
+      <script type="text/javascript" src="jquery-ui/js/jquery-ui-1.8.16.custom.min.js"></script>
+     -->
+  </head>
+
+  <body>    <div class="top-banner-root">
+      <span class="top-banner-title-font">Test results</span>
+      <button id="button" class="button">Switch Retro Theme</button> <!-- button -->
+      <br/>
+      <span class="top-banner-font-1">1 suite, 12 failed tests</span>
+    </div> <!-- top-banner-root -->
+    <div class="navigator-root">
+      <div class="navigator-suite-header">
+        <span>All suites</span>
+        <a href="#" title="Collapse/expand all the suites" class="collapse-all-link">
+          <img src="collapseall.gif" class="collapse-all-icon">
+          </img> <!-- collapse-all-icon -->
+        </a> <!-- collapse-all-link -->
+      </div> <!-- navigator-suite-header -->
+      <div class="suite">
+        <div class="rounded-window">
+          <div class="suite-header light-rounded-window-top">
+            <a href="#" panel-name="suite-Suite" class="navigator-link">
+              <span class="suite-name border-failed">Suite</span>
+            </a> <!-- navigator-link -->
+          </div> <!-- suite-header light-rounded-window-top -->
+          <div class="navigator-suite-content">
+            <div class="suite-section-title">
+              <span>Info</span>
+            </div> <!-- suite-section-title -->
+            <div class="suite-section-content">
+              <ul>
+                <li>
+                  <a href="#" panel-name="test-xml-Suite" class="navigator-link ">
+                    <span>testng.xml</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="testlist-Suite" class="navigator-link ">
+                    <span class="test-stats">1 test</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="group-Suite" class="navigator-link ">
+                    <span>0 groups</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="times-Suite" class="navigator-link ">
+                    <span>Times</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="reporter-Suite" class="navigator-link ">
+                    <span>Reporter output</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="ignored-methods-Suite" class="navigator-link ">
+                    <span>Ignored methods</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="chronological-Suite" class="navigator-link ">
+                    <span>Chronological view</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+              </ul>
+            </div> <!-- suite-section-content -->
+            <div class="result-section">
+              <div class="suite-section-title">
+                <span>Results</span>
+              </div> <!-- suite-section-title -->
+              <div class="suite-section-content">
+                <ul>
+                  <li>
+                    <span class="method-stats">42 methods, 12 failed,  16 skipped,  14 passed</span>
+                  </li>
+                  <li>
+                    <span class="method-list-title failed">Failed methods</span>
+                    <span class="show-or-hide-methods failed">
+                      <a href="#" panel-name="suite-Suite" class="hide-methods failed suite-Suite"> (hide)</a> <!-- hide-methods failed suite-Suite -->
+                      <a href="#" panel-name="suite-Suite" class="show-methods failed suite-Suite"> (show)</a> <!-- show-methods failed suite-Suite -->
+                    </span>
+                    <div class="method-list-content failed suite-Suite">
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="STB.Remote.testcase.MyRemote" class="method navigator-link" hash-for-method="Connect_and_Disconnect">Connect_and_Disconnect</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="STB.Remote.testcase.MyRemote" class="method navigator-link" hash-for-method="Connect_to_STB_and_check_Soft_Remote_Dashboard_UI">Connect_to_STB_and_check_Soft_Remote_Dashboard_UI</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="STB.Remote.testcase.MyRemote" class="method navigator-link" hash-for-method="appsSection">appsSection</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="STB.Remote.testcase.MyRemote" class="method navigator-link" hash-for-method="keypad">keypad</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="STB.Remote.testcase.MyRemote" class="method navigator-link" hash-for-method="okAndLRDU">okAndLRDU</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="STB.Remote.testcase.MyRemote" class="method navigator-link" hash-for-method="okAndLRDU">okAndLRDU</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="STB.Remote.testcase.MyRemote" class="method navigator-link" hash-for-method="okAndLRDU">okAndLRDU</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="STB.Remote.testcase.MyRemote" class="method navigator-link" hash-for-method="okAndLRDU">okAndLRDU</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="STB.Remote.testcase.MyRemote" class="method navigator-link" hash-for-method="okAndLRDU">okAndLRDU</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="STB.Remote.testcase.MyRemote" class="method navigator-link" hash-for-method="okAndLRDU">okAndLRDU</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="STB.Remote.testcase.MyRemote" class="method navigator-link" hash-for-method="okAndLRDU">okAndLRDU</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="STB.Remote.testcase.MyRemote" class="method navigator-link" hash-for-method="power">power</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content failed suite-Suite -->
+                  </li>
+                  <li>
+                    <span class="method-list-title skipped">Skipped methods</span>
+                    <span class="show-or-hide-methods skipped">
+                      <a href="#" panel-name="suite-Suite" class="hide-methods skipped suite-Suite"> (hide)</a> <!-- hide-methods skipped suite-Suite -->
+                      <a href="#" panel-name="suite-Suite" class="show-methods skipped suite-Suite"> (show)</a> <!-- show-methods skipped suite-Suite -->
+                    </span>
+                    <div class="method-list-content skipped suite-Suite">
+                      <span>
+                        <img src="skipped.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="STB.Remote.testcase.MyRemote" class="method navigator-link" hash-for-method="stbTile_btOn_pairedState">stbTile_btOn_pairedState</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content skipped suite-Suite -->
+                  </li>
+                  <li>
+                    <span class="method-list-title skipped">Retried methods</span>
+                    <span class="show-or-hide-methods skipped">
+                      <a href="#" panel-name="suite-Suite" class="hide-methods skipped suite-Suite"> (hide)</a> <!-- hide-methods skipped suite-Suite -->
+                      <a href="#" panel-name="suite-Suite" class="show-methods skipped suite-Suite"> (show)</a> <!-- show-methods skipped suite-Suite -->
+                    </span>
+                    <div class="method-list-content skipped suite-Suite">
+                      <span>
+                        <img src="skipped.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="STB.Remote.testcase.MyRemote" class="method navigator-link" hash-for-method="Connect_and_Disconnect">Connect_and_Disconnect</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="skipped.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="STB.Remote.testcase.MyRemote" class="method navigator-link" hash-for-method="Connect_and_Disconnect">Connect_and_Disconnect</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="skipped.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="STB.Remote.testcase.MyRemote" class="method navigator-link" hash-for-method="Verify_whether_STB_can_be_Renamed_while_Pairing">Verify_whether_STB_can_be_Renamed_while_Pairing</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="skipped.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="STB.Remote.testcase.MyRemote" class="method navigator-link" hash-for-method="Verify_whether_STB_can_be_Renamed_while_Pairing">Verify_whether_STB_can_be_Renamed_while_Pairing</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="skipped.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="STB.Remote.testcase.MyRemote" class="method navigator-link" hash-for-method="appsSection">appsSection</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="skipped.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="STB.Remote.testcase.MyRemote" class="method navigator-link" hash-for-method="appsSection">appsSection</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="skipped.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="STB.Remote.testcase.MyRemote" class="method navigator-link" hash-for-method="gamepad">gamepad</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="skipped.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="STB.Remote.testcase.MyRemote" class="method navigator-link" hash-for-method="keypad">keypad</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="skipped.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="STB.Remote.testcase.MyRemote" class="method navigator-link" hash-for-method="keypad">keypad</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="skipped.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="STB.Remote.testcase.MyRemote" class="method navigator-link" hash-for-method="okAndLRDU">okAndLRDU</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="skipped.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="STB.Remote.testcase.MyRemote" class="method navigator-link" hash-for-method="okAndLRDU">okAndLRDU</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="skipped.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="STB.Remote.testcase.MyRemote" class="method navigator-link" hash-for-method="power">power</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="skipped.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="STB.Remote.testcase.MyRemote" class="method navigator-link" hash-for-method="power">power</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="skipped.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="STB.Remote.testcase.MyRemote" class="method navigator-link" hash-for-method="unpair">unpair</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="skipped.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="STB.Remote.testcase.MyRemote" class="method navigator-link" hash-for-method="volume">volume</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content skipped suite-Suite -->
+                  </li>
+                  <li>
+                    <span class="method-list-title passed">Passed methods</span>
+                    <span class="show-or-hide-methods passed">
+                      <a href="#" panel-name="suite-Suite" class="hide-methods passed suite-Suite"> (hide)</a> <!-- hide-methods passed suite-Suite -->
+                      <a href="#" panel-name="suite-Suite" class="show-methods passed suite-Suite"> (show)</a> <!-- show-methods passed suite-Suite -->
+                    </span>
+                    <div class="method-list-content passed suite-Suite">
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="STB.Remote.testcase.MyRemote" class="method navigator-link" hash-for-method="Launch_JioHome_App">Launch_JioHome_App</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="STB.Remote.testcase.MyRemote" class="method navigator-link" hash-for-method="Launch_JioHome_App2">Launch_JioHome_App2</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="STB.Remote.testcase.MyRemote" class="method navigator-link" hash-for-method="Verify_whether_STB_can_be_Renamed_while_Pairing">Verify_whether_STB_can_be_Renamed_while_Pairing</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="STB.Remote.testcase.MyRemote" class="method navigator-link" hash-for-method="advertise">advertise</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="STB.Remote.testcase.MyRemote" class="method navigator-link" hash-for-method="gamepad">gamepad</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="STB.Remote.testcase.MyRemote" class="method navigator-link" hash-for-method="okAndLRDU">okAndLRDU</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="STB.Remote.testcase.MyRemote" class="method navigator-link" hash-for-method="pairing">pairing</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="STB.Remote.testcase.MyRemote" class="method navigator-link" hash-for-method="promptScreen">promptScreen</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="STB.Remote.testcase.MyRemote" class="method navigator-link" hash-for-method="renamePairedStb">renamePairedStb</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="STB.Remote.testcase.MyRemote" class="method navigator-link" hash-for-method="renameWhilePairing">renameWhilePairing</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="STB.Remote.testcase.MyRemote" class="method navigator-link" hash-for-method="stbTile_btOff">stbTile_btOff</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="STB.Remote.testcase.MyRemote" class="method navigator-link" hash-for-method="stbTile_btOn_unpairedState">stbTile_btOn_unpairedState</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="STB.Remote.testcase.MyRemote" class="method navigator-link" hash-for-method="unpair">unpair</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="STB.Remote.testcase.MyRemote" class="method navigator-link" hash-for-method="volume">volume</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content passed suite-Suite -->
+                  </li>
+                </ul>
+              </div> <!-- suite-section-content -->
+            </div> <!-- result-section -->
+          </div> <!-- navigator-suite-content -->
+        </div> <!-- rounded-window -->
+      </div> <!-- suite -->
+    </div> <!-- navigator-root -->
+    <div class="wrapper">
+      <div class="main-panel-root">
+        <div panel-name="suite-Suite" class="panel Suite">
+          <div class="suite-Suite-class-failed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="failed.png"/>
+              <span class="class-name">STB.Remote.testcase.MyRemote</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="Connect_and_Disconnect">
+                  </a> <!-- Connect_and_Disconnect -->
+                  <span class="method-name">Connect_and_Disconnect</span>
+                  <div class="stack-trace">java.lang.AssertionError: null
+	at STB.Remote.testcase.MyRemoteMethods.navigateToDashboardFromRemoteScreen(MyRemoteMethods.java:142)
+	at STB.Remote.testcase.MyRemote.Connect_and_Disconnect(MyRemote.java:138)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 27 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(Connect and Disconnect to a Paired STB)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="Connect_to_STB_and_check_Soft_Remote_Dashboard_UI">
+                  </a> <!-- Connect_to_STB_and_check_Soft_Remote_Dashboard_UI -->
+                  <span class="method-name">Connect_to_STB_and_check_Soft_Remote_Dashboard_UI</span>
+                  <div class="stack-trace">java.lang.AssertionError: null
+	at STB.Remote.testcase.MyRemoteMethods.navigateToSTBScanPage(MyRemoteMethods.java:177)
+	at STB.Remote.testcase.MyRemote.Connect_to_STB_and_check_Soft_Remote_Dashboard_UI(MyRemote.java:199)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 27 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(Connect to STB and check Soft Remote Dashboard UI)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="appsSection">
+                  </a> <!-- appsSection -->
+                  <span class="method-name">appsSection</span>
+                  <div class="stack-trace">java.lang.AssertionError: null
+	at STB.Remote.testcase.MyRemoteMethods.navigateToDashboardFromRemoteScreen(MyRemoteMethods.java:142)
+	at STB.Remote.testcase.MyRemote.appsSection(MyRemote.java:120)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 27 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(Verify whether Apps selected from APPS section of soft remote are rendering on STB properly or not)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="keypad">
+                  </a> <!-- keypad -->
+                  <span class="method-name">keypad</span>
+                  <div class="stack-trace">java.lang.AssertionError: null
+	at STB.Remote.testcase.MyRemoteMethods.jioSphere(MyRemoteMethods.java:1191)
+	at STB.Remote.testcase.MyRemote.keypad(MyRemote.java:92)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 27 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(Verify whether soft remote Keypad is working properly on text field of any app in STB)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="okAndLRDU">
+                  </a> <!-- okAndLRDU -->
+                  <span class="method-name">okAndLRDU</span>
+                  <div class="stack-trace">java.lang.AssertionError: null
+	at STB.Remote.testcase.MyRemoteMethods.lrdu_buttons(MyRemoteMethods.java:809)
+	at STB.Remote.testcase.MyRemote.okAndLRDU(MyRemote.java:74)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 27 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(Verify whether OK button and LRDU buttons are properly working on STB Dashboard)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="okAndLRDU">
+                  </a> <!-- okAndLRDU -->
+                  <span class="method-name">okAndLRDU</span>
+                  <div class="stack-trace">java.lang.AssertionError: null
+	at STB.Remote.testcase.MyRemoteMethods.navigateToSTBScanPage(MyRemoteMethods.java:177)
+	at STB.Remote.testcase.MyRemote.okAndLRDU(MyRemote.java:72)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 27 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(Verify whether OK button and LRDU buttons are properly working on STB Dashboard)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="okAndLRDU">
+                  </a> <!-- okAndLRDU -->
+                  <span class="method-name">okAndLRDU</span>
+                  <div class="stack-trace">java.lang.AssertionError: null
+	at STB.Remote.testcase.MyRemoteMethods.navigateToSTBScanPage(MyRemoteMethods.java:177)
+	at STB.Remote.testcase.MyRemote.okAndLRDU(MyRemote.java:72)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 27 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(Verify whether OK button and LRDU buttons are properly working on STB Dashboard)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="okAndLRDU">
+                  </a> <!-- okAndLRDU -->
+                  <span class="method-name">okAndLRDU</span>
+                  <div class="stack-trace">java.lang.AssertionError: null
+	at STB.Remote.testcase.MyRemoteMethods.navigateToSTBScanPage(MyRemoteMethods.java:177)
+	at STB.Remote.testcase.MyRemote.okAndLRDU(MyRemote.java:72)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 27 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(Verify whether OK button and LRDU buttons are properly working on STB Dashboard)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="okAndLRDU">
+                  </a> <!-- okAndLRDU -->
+                  <span class="method-name">okAndLRDU</span>
+                  <div class="stack-trace">java.lang.AssertionError: null
+	at STB.Remote.testcase.MyRemoteMethods.navigateToSTBScanPage(MyRemoteMethods.java:177)
+	at STB.Remote.testcase.MyRemote.okAndLRDU(MyRemote.java:72)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 27 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(Verify whether OK button and LRDU buttons are properly working on STB Dashboard)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="okAndLRDU">
+                  </a> <!-- okAndLRDU -->
+                  <span class="method-name">okAndLRDU</span>
+                  <div class="stack-trace">java.lang.AssertionError: null
+	at STB.Remote.testcase.MyRemoteMethods.navigateToSTBScanPage(MyRemoteMethods.java:177)
+	at STB.Remote.testcase.MyRemote.okAndLRDU(MyRemote.java:72)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 27 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(Verify whether OK button and LRDU buttons are properly working on STB Dashboard)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="okAndLRDU">
+                  </a> <!-- okAndLRDU -->
+                  <span class="method-name">okAndLRDU</span>
+                  <div class="stack-trace">java.lang.AssertionError: null
+	at STB.Remote.testcase.MyRemoteMethods.navigateToSTBScanPage(MyRemoteMethods.java:177)
+	at STB.Remote.testcase.MyRemote.okAndLRDU(MyRemote.java:72)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 27 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(Verify whether OK button and LRDU buttons are properly working on STB Dashboard)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="power">
+                  </a> <!-- power -->
+                  <span class="method-name">power</span>
+                  <div class="stack-trace">java.lang.AssertionError: null
+	at STB.Remote.testcase.MyRemoteMethods.navigateToDashboardFromRemoteScreen(MyRemoteMethods.java:142)
+	at STB.Remote.testcase.MyRemote.power(MyRemote.java:129)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 27 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(To verify the functionality of Power button)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Suite-class-failed -->
+          <div class="suite-Suite-class-skipped">
+            <div class="main-panel-header rounded-window-top">
+              <img src="skipped.png"/>
+              <span class="class-name">STB.Remote.testcase.MyRemote</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="Connect_and_Disconnect">
+                  </a> <!-- Connect_and_Disconnect -->
+                  <span class="method-name">Connect_and_Disconnect</span>
+                  <div class="stack-trace">java.lang.AssertionError: null
+	at STB.Remote.testcase.MyRemoteMethods.navigateToDashboardFromRemoteScreen(MyRemoteMethods.java:142)
+	at STB.Remote.testcase.MyRemote.Connect_and_Disconnect(MyRemote.java:138)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 27 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(Connect and Disconnect to a Paired STB)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="Connect_and_Disconnect">
+                  </a> <!-- Connect_and_Disconnect -->
+                  <span class="method-name">Connect_and_Disconnect</span>
+                  <div class="stack-trace">java.lang.AssertionError: null
+	at STB.Remote.testcase.MyRemoteMethods.navigateToDashboardFromRemoteScreen(MyRemoteMethods.java:142)
+	at STB.Remote.testcase.MyRemote.Connect_and_Disconnect(MyRemote.java:138)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 27 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(Connect and Disconnect to a Paired STB)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="Verify_whether_STB_can_be_Renamed_while_Pairing">
+                  </a> <!-- Verify_whether_STB_can_be_Renamed_while_Pairing -->
+                  <span class="method-name">Verify_whether_STB_can_be_Renamed_while_Pairing</span>
+                  <div class="stack-trace">java.lang.AssertionError: null
+	at STB.Remote.testcase.MyRemoteMethods.pairSTB(MyRemoteMethods.java:298)
+	at STB.Remote.testcase.MyRemote.Verify_whether_STB_can_be_Renamed_while_Pairing(MyRemote.java:160)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 27 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(Verify whether STB can be Renamed while Pairing)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="Verify_whether_STB_can_be_Renamed_while_Pairing">
+                  </a> <!-- Verify_whether_STB_can_be_Renamed_while_Pairing -->
+                  <span class="method-name">Verify_whether_STB_can_be_Renamed_while_Pairing</span>
+                  <div class="stack-trace">java.lang.AssertionError: null
+	at STB.Remote.testcase.MyRemoteMethods.pairSTB(MyRemoteMethods.java:298)
+	at STB.Remote.testcase.MyRemote.Verify_whether_STB_can_be_Renamed_while_Pairing(MyRemote.java:160)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 27 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(Verify whether STB can be Renamed while Pairing)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="appsSection">
+                  </a> <!-- appsSection -->
+                  <span class="method-name">appsSection</span>
+                  <div class="stack-trace">java.lang.AssertionError: null
+	at STB.Remote.testcase.MyRemoteMethods.navigateToDashboardFromRemoteScreen(MyRemoteMethods.java:142)
+	at STB.Remote.testcase.MyRemote.appsSection(MyRemote.java:120)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 27 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(Verify whether Apps selected from APPS section of soft remote are rendering on STB properly or not)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="appsSection">
+                  </a> <!-- appsSection -->
+                  <span class="method-name">appsSection</span>
+                  <div class="stack-trace">java.lang.AssertionError: null
+	at STB.Remote.testcase.MyRemoteMethods.navigateToDashboardFromRemoteScreen(MyRemoteMethods.java:142)
+	at STB.Remote.testcase.MyRemote.appsSection(MyRemote.java:120)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 27 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(Verify whether Apps selected from APPS section of soft remote are rendering on STB properly or not)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="gamepad">
+                  </a> <!-- gamepad -->
+                  <span class="method-name">gamepad</span>
+                  <div class="stack-trace">java.lang.AssertionError: null
+	at STB.Remote.testcase.MyRemoteMethods.navigateToSTBScanPage(MyRemoteMethods.java:177)
+	at STB.Remote.testcase.MyRemote.gamepad(MyRemote.java:99)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 27 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(Verify whether JioGames app is launchable on STB from soft remote Gamepad)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="keypad">
+                  </a> <!-- keypad -->
+                  <span class="method-name">keypad</span>
+                  <div class="stack-trace">java.lang.AssertionError: null
+	at STB.Remote.testcase.MyRemoteMethods.navigateToSTBScanPage(MyRemoteMethods.java:177)
+	at STB.Remote.testcase.MyRemote.keypad(MyRemote.java:90)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 27 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(Verify whether soft remote Keypad is working properly on text field of any app in STB)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="keypad">
+                  </a> <!-- keypad -->
+                  <span class="method-name">keypad</span>
+                  <div class="stack-trace">java.lang.AssertionError: null
+	at STB.Remote.testcase.MyRemoteMethods.jioSphere(MyRemoteMethods.java:1191)
+	at STB.Remote.testcase.MyRemote.keypad(MyRemote.java:92)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 27 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(Verify whether soft remote Keypad is working properly on text field of any app in STB)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="okAndLRDU">
+                  </a> <!-- okAndLRDU -->
+                  <span class="method-name">okAndLRDU</span>
+                  <div class="stack-trace">java.lang.AssertionError: null
+	at STB.Remote.testcase.MyRemoteMethods.navigateToSTBScanPage(MyRemoteMethods.java:177)
+	at STB.Remote.testcase.MyRemote.okAndLRDU(MyRemote.java:72)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 27 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(Verify whether OK button and LRDU buttons are properly working on STB Dashboard)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="okAndLRDU">
+                  </a> <!-- okAndLRDU -->
+                  <span class="method-name">okAndLRDU</span>
+                  <div class="stack-trace">java.lang.AssertionError: null
+	at STB.Remote.testcase.MyRemoteMethods.navigateToSTBScanPage(MyRemoteMethods.java:177)
+	at STB.Remote.testcase.MyRemote.okAndLRDU(MyRemote.java:72)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 27 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(Verify whether OK button and LRDU buttons are properly working on STB Dashboard)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="power">
+                  </a> <!-- power -->
+                  <span class="method-name">power</span>
+                  <div class="stack-trace">java.lang.AssertionError: null
+	at STB.Remote.testcase.MyRemoteMethods.navigateToDashboardFromRemoteScreen(MyRemoteMethods.java:142)
+	at STB.Remote.testcase.MyRemote.power(MyRemote.java:129)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 27 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(To verify the functionality of Power button)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="power">
+                  </a> <!-- power -->
+                  <span class="method-name">power</span>
+                  <div class="stack-trace">java.lang.AssertionError: null
+	at STB.Remote.testcase.MyRemoteMethods.navigateToDashboardFromRemoteScreen(MyRemoteMethods.java:142)
+	at STB.Remote.testcase.MyRemote.power(MyRemote.java:129)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 27 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(To verify the functionality of Power button)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="stbTile_btOn_pairedState">
+                  </a> <!-- stbTile_btOn_pairedState -->
+                  <span class="method-name">stbTile_btOn_pairedState</span>
+                  <div class="stack-trace">java.lang.Throwable: Method STB.Remote.testcase.MyRemote.stbTile_btOn_pairedState() on instance STB.Remote.testcase.MyRemote@41d477ed depends on not successfully finished methods 
+[STB.Remote.testcase.MyRemote.Connect_to_STB_and_check_Soft_Remote_Dashboard_UI() on instance STB.Remote.testcase.MyRemote@41d477ed]
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 18 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(Verify whether STB remote tile is displaying as per UI when Bluetooth of Mobile is ON and STB is paired)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="unpair">
+                  </a> <!-- unpair -->
+                  <span class="method-name">unpair</span>
+                  <div class="stack-trace">java.lang.AssertionError: null
+	at STB.Remote.testcase.MyRemoteMethods.navigateToSTBScanPage(MyRemoteMethods.java:177)
+	at STB.Remote.testcase.MyRemote.unpair(MyRemote.java:151)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 27 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(To verify the STB Unpair flow)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="volume">
+                  </a> <!-- volume -->
+                  <span class="method-name">volume</span>
+                  <div class="stack-trace">java.lang.AssertionError: null
+	at STB.Remote.testcase.MyRemoteMethods.navigateToSTBScanPage(MyRemoteMethods.java:177)
+	at STB.Remote.testcase.MyRemote.volume(MyRemote.java:108)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 27 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(Verify whether volume of STB can be controlled from soft remote volume keys)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Suite-class-skipped -->
+          <div class="suite-Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">STB.Remote.testcase.MyRemote</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="Launch_JioHome_App">
+                  </a> <!-- Launch_JioHome_App -->
+                  <span class="method-name">Launch_JioHome_App</span>
+                  <em>
+(Launch JioHome App)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="Launch_JioHome_App2">
+                  </a> <!-- Launch_JioHome_App2 -->
+                  <span class="method-name">Launch_JioHome_App2</span>
+                  <em>
+(Launch JioHome App2)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="Verify_whether_STB_can_be_Renamed_while_Pairing">
+                  </a> <!-- Verify_whether_STB_can_be_Renamed_while_Pairing -->
+                  <span class="method-name">Verify_whether_STB_can_be_Renamed_while_Pairing</span>
+                  <em>
+(Verify whether STB can be Renamed while Pairing)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="advertise">
+                  </a> <!-- advertise -->
+                  <span class="method-name">advertise</span>
+                  <em>
+(Verify whether all the STBs within the range are being advertised on ADD REMOTE screen)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="gamepad">
+                  </a> <!-- gamepad -->
+                  <span class="method-name">gamepad</span>
+                  <em>
+(Verify whether JioGames app is launchable on STB from soft remote Gamepad)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="okAndLRDU">
+                  </a> <!-- okAndLRDU -->
+                  <span class="method-name">okAndLRDU</span>
+                  <em>
+(Verify whether OK button and LRDU buttons are properly working on STB Dashboard)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="pairing">
+                  </a> <!-- pairing -->
+                  <span class="method-name">pairing</span>
+                  <em>
+(To verify the STB Pairing flow)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="promptScreen">
+                  </a> <!-- promptScreen -->
+                  <span class="method-name">promptScreen</span>
+                  <em>
+(Verify whether app displays prompt screen to turn ON bluetooth if Bluetooth of Device is set in OFF state)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="renamePairedStb">
+                  </a> <!-- renamePairedStb -->
+                  <span class="method-name">renamePairedStb</span>
+                  <em>
+(Verify whether a Paired STB can be Renamed)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="renameWhilePairing">
+                  </a> <!-- renameWhilePairing -->
+                  <span class="method-name">renameWhilePairing</span>
+                  <em>
+(To verify whether STB can be Renamed while Pairing)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="stbTile_btOff">
+                  </a> <!-- stbTile_btOff -->
+                  <span class="method-name">stbTile_btOff</span>
+                  <em>
+(Verify whether STB remote tile is displaying as per UI when Bluetooth of Mobile is OFF)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="stbTile_btOn_unpairedState">
+                  </a> <!-- stbTile_btOn_unpairedState -->
+                  <span class="method-name">stbTile_btOn_unpairedState</span>
+                  <em>
+(Verify whether STB remote tile is displaying as per UI when Bluetooth of Mobile is ON and STB not paired)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="unpair">
+                  </a> <!-- unpair -->
+                  <span class="method-name">unpair</span>
+                  <em>
+(To verify the STB Unpair flow)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="volume">
+                  </a> <!-- volume -->
+                  <span class="method-name">volume</span>
+                  <em>
+(Verify whether volume of STB can be controlled from soft remote volume keys)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Suite-class-passed -->
+        </div> <!-- panel Suite -->
+        <div panel-name="test-xml-Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">/Users/akshat.verma/eclipse-workspace/Remote/testng.xml</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <pre>
+&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;
+&lt;!DOCTYPE suite SYSTEM &quot;https://testng.org/testng-1.0.dtd&quot;&gt;
+&lt;suite name=&quot;Suite&quot; guice-stage=&quot;DEVELOPMENT&quot;&gt;
+  &lt;parameter name=&quot;port_ios&quot; value=&quot;4723&quot;/&gt;
+  &lt;parameter name=&quot;platformVersion_ios&quot; value=&quot;18.5&quot;/&gt;
+  &lt;parameter name=&quot;udid_ios&quot; value=&quot;00008101-001271E00139001E&quot;/&gt;
+  &lt;parameter name=&quot;Device_Name_ios&quot; value=&quot;iPhone 15&quot;/&gt;
+  &lt;listeners&gt;
+    &lt;listener class-name=&quot;STB.Remote.ExtentReports.ExtentReportListener&quot;/&gt;
+  &lt;/listeners&gt;
+  &lt;test thread-count=&quot;1&quot; name=&quot;Test&quot;&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;STB.Remote.testcase.MyRemote&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- Test --&gt;
+&lt;/suite&gt; &lt;!-- Suite --&gt;
+            </pre>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="testlist-Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Tests for Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <ul>
+              <li>
+                <span class="test-name">Test (1 class)</span>
+              </li>
+            </ul>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="group-Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Groups for Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="times-Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Times for Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="times-div">
+              <script type="text/javascript">
+suiteTableInitFunctions.push('tableData_Suite');
+function tableData_Suite() {
+var data = new google.visualization.DataTable();
+data.addColumn('number', 'Number');
+data.addColumn('string', 'Method');
+data.addColumn('string', 'Class');
+data.addColumn('number', 'Time (ms)');
+data.addRows(42);
+data.setCell(0, 0, 0)
+data.setCell(0, 1, 'keypad')
+data.setCell(0, 2, 'STB.Remote.testcase.MyRemote')
+data.setCell(0, 3, 59975);
+data.setCell(1, 0, 1)
+data.setCell(1, 1, 'okAndLRDU')
+data.setCell(1, 2, 'STB.Remote.testcase.MyRemote')
+data.setCell(1, 3, 56429);
+data.setCell(2, 0, 2)
+data.setCell(2, 1, 'Verify_whether_STB_can_be_Renamed_while_Pairing')
+data.setCell(2, 2, 'STB.Remote.testcase.MyRemote')
+data.setCell(2, 3, 43876);
+data.setCell(3, 0, 3)
+data.setCell(3, 1, 'keypad')
+data.setCell(3, 2, 'STB.Remote.testcase.MyRemote')
+data.setCell(3, 3, 41906);
+data.setCell(4, 0, 4)
+data.setCell(4, 1, 'okAndLRDU')
+data.setCell(4, 2, 'STB.Remote.testcase.MyRemote')
+data.setCell(4, 3, 41799);
+data.setCell(5, 0, 5)
+data.setCell(5, 1, 'gamepad')
+data.setCell(5, 2, 'STB.Remote.testcase.MyRemote')
+data.setCell(5, 3, 34997);
+data.setCell(6, 0, 6)
+data.setCell(6, 1, 'Verify_whether_STB_can_be_Renamed_while_Pairing')
+data.setCell(6, 2, 'STB.Remote.testcase.MyRemote')
+data.setCell(6, 3, 33077);
+data.setCell(7, 0, 7)
+data.setCell(7, 1, 'unpair')
+data.setCell(7, 2, 'STB.Remote.testcase.MyRemote')
+data.setCell(7, 3, 31896);
+data.setCell(8, 0, 8)
+data.setCell(8, 1, 'promptScreen')
+data.setCell(8, 2, 'STB.Remote.testcase.MyRemote')
+data.setCell(8, 3, 31525);
+data.setCell(9, 0, 9)
+data.setCell(9, 1, 'Verify_whether_STB_can_be_Renamed_while_Pairing')
+data.setCell(9, 2, 'STB.Remote.testcase.MyRemote')
+data.setCell(9, 3, 28519);
+data.setCell(10, 0, 10)
+data.setCell(10, 1, 'pairing')
+data.setCell(10, 2, 'STB.Remote.testcase.MyRemote')
+data.setCell(10, 3, 27269);
+data.setCell(11, 0, 11)
+data.setCell(11, 1, 'volume')
+data.setCell(11, 2, 'STB.Remote.testcase.MyRemote')
+data.setCell(11, 3, 26539);
+data.setCell(12, 0, 12)
+data.setCell(12, 1, 'okAndLRDU')
+data.setCell(12, 2, 'STB.Remote.testcase.MyRemote')
+data.setCell(12, 3, 21991);
+data.setCell(13, 0, 13)
+data.setCell(13, 1, 'okAndLRDU')
+data.setCell(13, 2, 'STB.Remote.testcase.MyRemote')
+data.setCell(13, 3, 21935);
+data.setCell(14, 0, 14)
+data.setCell(14, 1, 'unpair')
+data.setCell(14, 2, 'STB.Remote.testcase.MyRemote')
+data.setCell(14, 3, 21918);
+data.setCell(15, 0, 15)
+data.setCell(15, 1, 'volume')
+data.setCell(15, 2, 'STB.Remote.testcase.MyRemote')
+data.setCell(15, 3, 21858);
+data.setCell(16, 0, 16)
+data.setCell(16, 1, 'okAndLRDU')
+data.setCell(16, 2, 'STB.Remote.testcase.MyRemote')
+data.setCell(16, 3, 21647);
+data.setCell(17, 0, 17)
+data.setCell(17, 1, 'okAndLRDU')
+data.setCell(17, 2, 'STB.Remote.testcase.MyRemote')
+data.setCell(17, 3, 21612);
+data.setCell(18, 0, 18)
+data.setCell(18, 1, 'okAndLRDU')
+data.setCell(18, 2, 'STB.Remote.testcase.MyRemote')
+data.setCell(18, 3, 21569);
+data.setCell(19, 0, 19)
+data.setCell(19, 1, 'gamepad')
+data.setCell(19, 2, 'STB.Remote.testcase.MyRemote')
+data.setCell(19, 3, 21549);
+data.setCell(20, 0, 20)
+data.setCell(20, 1, 'okAndLRDU')
+data.setCell(20, 2, 'STB.Remote.testcase.MyRemote')
+data.setCell(20, 3, 21454);
+data.setCell(21, 0, 21)
+data.setCell(21, 1, 'okAndLRDU')
+data.setCell(21, 2, 'STB.Remote.testcase.MyRemote')
+data.setCell(21, 3, 21413);
+data.setCell(22, 0, 22)
+data.setCell(22, 1, 'okAndLRDU')
+data.setCell(22, 2, 'STB.Remote.testcase.MyRemote')
+data.setCell(22, 3, 21379);
+data.setCell(23, 0, 23)
+data.setCell(23, 1, 'keypad')
+data.setCell(23, 2, 'STB.Remote.testcase.MyRemote')
+data.setCell(23, 3, 21273);
+data.setCell(24, 0, 24)
+data.setCell(24, 1, 'Connect_to_STB_and_check_Soft_Remote_Dashboard_UI')
+data.setCell(24, 2, 'STB.Remote.testcase.MyRemote')
+data.setCell(24, 3, 21003);
+data.setCell(25, 0, 25)
+data.setCell(25, 1, 'renamePairedStb')
+data.setCell(25, 2, 'STB.Remote.testcase.MyRemote')
+data.setCell(25, 3, 20086);
+data.setCell(26, 0, 26)
+data.setCell(26, 1, 'power')
+data.setCell(26, 2, 'STB.Remote.testcase.MyRemote')
+data.setCell(26, 3, 13076);
+data.setCell(27, 0, 27)
+data.setCell(27, 1, 'appsSection')
+data.setCell(27, 2, 'STB.Remote.testcase.MyRemote')
+data.setCell(27, 3, 13063);
+data.setCell(28, 0, 28)
+data.setCell(28, 1, 'advertise')
+data.setCell(28, 2, 'STB.Remote.testcase.MyRemote')
+data.setCell(28, 3, 13044);
+data.setCell(29, 0, 29)
+data.setCell(29, 1, 'Connect_and_Disconnect')
+data.setCell(29, 2, 'STB.Remote.testcase.MyRemote')
+data.setCell(29, 3, 13029);
+data.setCell(30, 0, 30)
+data.setCell(30, 1, 'Connect_and_Disconnect')
+data.setCell(30, 2, 'STB.Remote.testcase.MyRemote')
+data.setCell(30, 3, 13024);
+data.setCell(31, 0, 31)
+data.setCell(31, 1, 'appsSection')
+data.setCell(31, 2, 'STB.Remote.testcase.MyRemote')
+data.setCell(31, 3, 13020);
+data.setCell(32, 0, 32)
+data.setCell(32, 1, 'power')
+data.setCell(32, 2, 'STB.Remote.testcase.MyRemote')
+data.setCell(32, 3, 12988);
+data.setCell(33, 0, 33)
+data.setCell(33, 1, 'appsSection')
+data.setCell(33, 2, 'STB.Remote.testcase.MyRemote')
+data.setCell(33, 3, 12981);
+data.setCell(34, 0, 34)
+data.setCell(34, 1, 'power')
+data.setCell(34, 2, 'STB.Remote.testcase.MyRemote')
+data.setCell(34, 3, 12979);
+data.setCell(35, 0, 35)
+data.setCell(35, 1, 'Connect_and_Disconnect')
+data.setCell(35, 2, 'STB.Remote.testcase.MyRemote')
+data.setCell(35, 3, 12973);
+data.setCell(36, 0, 36)
+data.setCell(36, 1, 'Launch_JioHome_App')
+data.setCell(36, 2, 'STB.Remote.testcase.MyRemote')
+data.setCell(36, 3, 12373);
+data.setCell(37, 0, 37)
+data.setCell(37, 1, 'Launch_JioHome_App2')
+data.setCell(37, 2, 'STB.Remote.testcase.MyRemote')
+data.setCell(37, 3, 11677);
+data.setCell(38, 0, 38)
+data.setCell(38, 1, 'stbTile_btOff')
+data.setCell(38, 2, 'STB.Remote.testcase.MyRemote')
+data.setCell(38, 3, 9948);
+data.setCell(39, 0, 39)
+data.setCell(39, 1, 'stbTile_btOn_unpairedState')
+data.setCell(39, 2, 'STB.Remote.testcase.MyRemote')
+data.setCell(39, 3, 9369);
+data.setCell(40, 0, 40)
+data.setCell(40, 1, 'renameWhilePairing')
+data.setCell(40, 2, 'STB.Remote.testcase.MyRemote')
+data.setCell(40, 3, 3837);
+data.setCell(41, 0, 41)
+data.setCell(41, 1, 'stbTile_btOn_pairedState')
+data.setCell(41, 2, 'STB.Remote.testcase.MyRemote')
+data.setCell(41, 3, 0);
+window.suiteTableData['Suite']= { tableData: data, tableDiv: 'times-div-Suite'}
+return data;
+}
+              </script>
+              <span class="suite-total-time">Total running time: 15 minutes</span>
+              <div id="times-div-Suite">
+              </div> <!-- times-div-Suite -->
+            </div> <!-- times-div -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="reporter-Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Reporter output for Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="ignored-methods-Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">1 ignored method</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="ignored-class-div">
+              <span class="ignored-class-name">STB.Remote.testcase.MyRemote</span>
+              <div class="ignored-methods-div">
+                <span class="ignored-method-name">numpad</span>
+                <br/>
+              </div> <!-- ignored-methods-div -->
+            </div> <!-- ignored-class-div -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="chronological-Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Methods in chronological order</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="chronological-class">
+              <div class="chronological-class-name">STB.Remote.testcase.MyRemote</div> <!-- chronological-class-name -->
+              <div class="configuration-suite before">
+                <span class="method-name">configure(iPhone 15, 00008101-001271E00139001E, 18.5, 4723)</span>
+                <span class="method-start">0 ms</span>
+              </div> <!-- configuration-suite before -->
+              <div class="configuration-class before">
+                <span class="method-name">configureApp</span>
+                <span class="method-start">9867 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="test-method">
+                <span class="method-name">Launch_JioHome_App</span>
+                <span class="method-start">23741 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">advertise</span>
+                <span class="method-start">36120 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">pairing</span>
+                <span class="method-start">49173 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">renameWhilePairing</span>
+                <span class="method-start">76446 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">okAndLRDU</span>
+                <span class="method-start">80293 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">okAndLRDU</span>
+                <span class="method-start">104816 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">okAndLRDU</span>
+                <span class="method-start">161247 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">okAndLRDU</span>
+                <span class="method-start">185645 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">okAndLRDU</span>
+                <span class="method-start">227681 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">okAndLRDU</span>
+                <span class="method-start">249295 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">okAndLRDU</span>
+                <span class="method-start">271115 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">okAndLRDU</span>
+                <span class="method-start">292962 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">okAndLRDU</span>
+                <span class="method-start">314647 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">okAndLRDU</span>
+                <span class="method-start">336522 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">keypad</span>
+                <span class="method-start">358165 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">keypad</span>
+                <span class="method-start">381992 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">keypad</span>
+                <span class="method-start">444528 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">gamepad</span>
+                <span class="method-start">486664 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">gamepad</span>
+                <span class="method-start">510685 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">volume</span>
+                <span class="method-start">545686 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">volume</span>
+                <span class="method-start">570077 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">appsSection</span>
+                <span class="method-start">596623 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">appsSection</span>
+                <span class="method-start">612153 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">appsSection</span>
+                <span class="method-start">627761 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">power</span>
+                <span class="method-start">640994 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">power</span>
+                <span class="method-start">656484 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">power</span>
+                <span class="method-start">672053 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">Connect_and_Disconnect</span>
+                <span class="method-start">685233 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">Connect_and_Disconnect</span>
+                <span class="method-start">700818 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">Connect_and_Disconnect</span>
+                <span class="method-start">716405 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">renamePairedStb</span>
+                <span class="method-start">729619 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">unpair</span>
+                <span class="method-start">749712 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">unpair</span>
+                <span class="method-start">774144 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">Verify_whether_STB_can_be_Renamed_while_Pairing</span>
+                <span class="method-start">806049 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">Verify_whether_STB_can_be_Renamed_while_Pairing</span>
+                <span class="method-start">852418 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">Verify_whether_STB_can_be_Renamed_while_Pairing</span>
+                <span class="method-start">883474 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">Launch_JioHome_App2</span>
+                <span class="method-start">916558 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">stbTile_btOff</span>
+                <span class="method-start">928238 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">stbTile_btOn_unpairedState</span>
+                <span class="method-start">938186 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">promptScreen</span>
+                <span class="method-start">947556 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">Connect_to_STB_and_check_Soft_Remote_Dashboard_UI</span>
+                <span class="method-start">979082 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-class after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">1000335 ms</span>
+              </div> <!-- configuration-class after -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+      </div> <!-- main-panel-root -->
+    </div> <!-- wrapper -->
+  </body>
+<script type="text/javascript" src="testng-reports2.js"></script>
+</html>

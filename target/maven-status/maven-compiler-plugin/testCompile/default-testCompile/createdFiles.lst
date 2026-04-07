@@ -1,0 +1,9 @@
+STB/Remote/testcase/MyRemote.class
+STB/Remote/Setup/BaseClass.class
+STB/Remote/Setup/StartAndStopAllServers.class
+STB/Remote/testcase/MyRemoteMethods$1.class
+STB/Remote/testcase/MyRemoteMethods.class
+STB/Remote/Setup/XCUITestOptionsClass.class
+STB/Remote/testcase/MyRemoteMethods$AudioState.class
+STB/Remote/Setup/DriverFactory.class
+STB/Remote/Setup/SetPropertiesFile.class

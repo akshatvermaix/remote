@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="Default test(failed)">
+    <classes>
+      <class name="STB.Remote.testcase.MyRemote">
+        <methods>
+          <include name="power"/>
+          <include name="advertise"/>
+          <include name="configureApp"/>
+          <include name="promptScreen"/>
+          <include name="renamePairedStb"/>
+          <include name="stbTile_btOn_unpairedState"/>
+          <include name="volume"/>
+          <include name="stbTile_btOff"/>
+          <include name="Launch_JioHome_App"/>
+          <include name="Launch_JioHome_App2"/>
+          <include name="pairing"/>
+          <include name="gamepad"/>
+          <include name="configure"/>
+          <include name="Connect_to_STB_and_check_Soft_Remote_Dashboard_UI"/>
+          <include name="numpad"/>
+          <include name="renameWhilePairing"/>
+          <include name="stbTile_btOn_pairedState"/>
+          <include name="okAndLRDU"/>
+          <include name="keypad"/>
+          <include name="tearDown"/>
+          <include name="Verify_whether_STB_can_be_Renamed_while_Pairing"/>
+          <include name="Connect_and_Disconnect"/>
+          <include name="appsSection"/>
+          <include name="unpair"/>
+        </methods>
+      </class> <!-- STB.Remote.testcase.MyRemote -->
+    </classes>
+  </test> <!-- Default test(failed) -->
+</suite> <!-- Failed suite [Default suite] -->

@@ -1,0 +1,27 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(java -version)",
+      "Bash(mvn -version)",
+      "Bash(mvn clean:*)",
+      "Bash(cat /Users/akshat.verma/eclipse-workspace/Remote/.settings/*.prefs)",
+      "Bash(find /Users/akshat.verma/eclipse-workspace/Remote -name *.factorypath)",
+      "Bash(xargs cat:*)",
+      "Bash(appium --version)",
+      "Bash(appium driver:*)",
+      "Bash(node -e \"require\\(''''/usr/local/lib/node_modules/appium/build/lib/main.js''''\\)\")",
+      "Read(//usr/local/lib/node_modules/appium/build/lib/**)",
+      "Read(//opt/homebrew/lib/node_modules/appium/build/lib/**)",
+      "Read(//usr/local/bin/**)",
+      "Bash(/usr/local/bin/node /usr/local/lib/node_modules/appium/build/lib/main.js --version)",
+      "Bash(/usr/local/bin/node /usr/local/lib/node_modules/appium/build/lib/main.js driver list --installed 2>&1)",
+      "Bash(adb -s 192.168.31.24:5555 shell dumpsys package io.appium.uiautomator2.server)",
+      "Bash(echo $ANDROID_HOME)",
+      "Bash(echo $ANDROID_SDK_ROOT)",
+      "Bash(lsof -ti:6723)",
+      "Bash(xargs kill:*)",
+      "Bash(pkill -f \"mvn\\\\|surefire\\\\|ForkedBooter\")",
+      "Bash(lsof -ti:4723)"
+    ]
+  }
+}
